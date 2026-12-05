@@ -1,0 +1,66 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Julia Nekrasova": {},
+    "Mikhail Kanarskii": {},
+    "Dmitriy Yankevich": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/cz4mp794z7.2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001172",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001172",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Overnight Polysomnographic Records",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "5.77 GB (16 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Overnight polysomnographic (PSG) recordings from 15 in-patients with chronic disorders of consciousness (DOC), forming the second part of a 40-recording collection. Patients had persistent or permanent DOC following severe acquired brain damage (traumatic, anoxic, vascular, or inflammatory), and recordings average 14.7 hours. Data were acquired with a SOMNOscreen plus PSG system and converted to BIDS EEG without altering signal values.",
+  "methods_description": "Overnight PSG recordings were acquired with a SOMNOscreen plus system from the afternoon or evening to the following morning, using Ag/AgCl electrodes for EEG. Recordings are stored as EDF at 256 Hz, with only header date and patient fields anonymised.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "polysomnography"
+    },
+    {
+      "term": "sleep"
+    },
+    {
+      "term": "Consciousness Disorders",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003244"
+    },
+    {
+      "term": "brain injury"
+    }
+  ],
+  "source_hash": "5681e81f8c1c766f340a3813d291c3f56bbcf50bccdb86dbc8bdbf1febf30598"
+}
