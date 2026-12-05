@@ -1,0 +1,37 @@
+{
+  "dataset_id": "nm001172",
+  "sources": [
+    {
+      "note": "Mendeley Data records named in dataset_description.json (SourceDatasets); their descriptions state the study but define no event labels (checked in the README of this dataset, which quotes them)"
+    }
+  ],
+  "trial_type": {
+    "Ñòàðò èçìåðåíèÿ": {
+      "name": "Ñòàðò èçìåðåíèÿ",
+      "description": "not documented upstream",
+      "source": "label stored in the EDF+ annotation channel as recorded; the upstream record does not describe it"
+    },
+    "Ñâåò Âêë": {
+      "name": "Ñâåò Âêë",
+      "description": "not documented upstream",
+      "source": "label stored in the EDF+ annotation channel as recorded; the upstream record does not describe it"
+    },
+    "Patient Marker": {
+      "name": "Patient Marker",
+      "description": "not documented upstream",
+      "source": "label stored in the EDF+ annotation channel as recorded; the upstream record does not describe it"
+    }
+  },
+  "value": {
+    "1": {
+      "name": "1",
+      "description": "not documented upstream",
+      "source": "integer assigned to the label by the converter (mne-bids event ids); not an upstream code"
+    },
+    "2": {
+      "name": "2",
+      "description": "not documented upstream",
+      "source": "integer assigned to the label by the converter (mne-bids event ids); not an upstream code"
+    }
+  }
+}

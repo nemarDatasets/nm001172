@@ -1,3 +1,6 @@
+1.0.5 2026-12-05
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (82 of 82 entries are "not documented upstream") (enrich_events).
+
 1.0.4 2026-12-05
   - added the 23 recordings of Part 1 (https://doi.org/10.17632/7byy6n8fwr.2) next to the 15 of Part 2: one dataset, 38 subject labels (recording numbers from the file names), 596.4 h.
   - Name and README describe both upstream records; SourceDatasets lists both.
