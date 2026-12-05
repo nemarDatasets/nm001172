@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Parts 1 and 2",
-  "description": "Overnight polysomnographic (PSG) recordings from patients with chronic disorders of consciousness resulting from traumatic, anoxic, vascular, or inflammatory brain injury. The BIDS conversion merges two upstream Mendeley Data releases and contains 38 EDF recordings totaling about 596 hours. Recordings span the afternoon or evening through the following morning and were acquired in in-patients at a intensive care and rehabilitology research center.",
-  "methods_description": "Recordings were acquired overnight with a SOMNOscreen plus PSG system, using Ag/AgCl electrodes for EEG. Mean recording duration was about 14.7 hours. Patients were in-patients with persistent DOC, at least one month and less than one year post-injury, and none received tranquilizers, barbiturates, antipsychotics, or antidepressants. EDF files were converted to BIDS unmodified, with only header date and patient fields anonymised.",
+  "description": "Overnight polysomnographic (PSG) recordings from patients with chronic disorders of consciousness (DOC) due to severe acquired brain damage, including traumatic, anoxic, vascular and inflammatory etiologies. The BIDS dataset contains 38 EDF recordings (about 596 hours in total, 256 Hz) combining two upstream Mendeley Data records, Part 1 and Part 2, of a single 40-recording study. Recordings span the afternoon or evening through the following morning and were acquired in in-patients at a intensive care and rehabilitology research center.",
+  "methods_description": "Data were acquired overnight with a SOMNOscreen plus PSG system using Ag/AgCl electrodes for EEG. Mean recording duration was about 14.7 hours in Part 2. Patients had persistent or permanent DOC with time since injury between one month and one year, and none received tranquilizers, barbiturates, antipsychotics, or antidepressants. EDF files were copied unmodified with only header fields anonymised.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,20 +19,21 @@
       "term": "polysomnography"
     },
     {
+      "term": "sleep"
+    },
+    {
       "term": "Consciousness Disorders",
       "subject_scheme": "MeSH",
       "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D003244"
     },
     {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
       "term": "Brain Injuries",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001930"
+    },
+    {
+      "term": "overnight recording"
     }
   ],
   "related_identifiers": [
@@ -71,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "def71b970bc1a38773bcd37bc50bc4e3ebcdfbdf1f8bfd7fdb5a09f3883e21ee"
+  "source_hash": "d53942fc1b9c596c4521869c63ed3efa795e324c7f428ad2e2a47a4dd7f7984c"
 }
