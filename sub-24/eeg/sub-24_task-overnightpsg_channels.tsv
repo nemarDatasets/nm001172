@@ -1,0 +1,25 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+EOG1:A2	EOG	uV	10.0	10.0	ElectroOculoGram	256	good	n/a
+EOG2:A1	EOG	uV	10.0	10.0	ElectroOculoGram	128	good	n/a
+F3:A2	EEG	uV	10.0	10.0	ElectroEncephaloGram	128	good	n/a
+F4:A1	EEG	uV	10.0	10.0	ElectroEncephaloGram	128	good	n/a
+C3:A2	EEG	uV	10.0	10.0	ElectroEncephaloGram	128	good	n/a
+C4:A1	EEG	uV	10.0	10.0	ElectroEncephaloGram	128	good	n/a
+O1:A2	EEG	uV	10.0	10.0	ElectroEncephaloGram	128	good	n/a
+O2:A1	EEG	uV	10.0	10.0	ElectroEncephaloGram	128	good	n/a
+EMG	EMG	uV	10.0	10.0	ElectroMyoGram	256	good	n/a
+ECG 2	ECG	uV	10.0	10.0	ElectroCardioGram	256	good	n/a
+EOG1	EOG	uV	10.0	10.0	ElectroOculoGram	256	good	n/a
+EOG2	EOG	uV	10.0	10.0	ElectroOculoGram	128	good	n/a
+EOG1:A1	EOG	uV	10.0	10.0	ElectroOculoGram	256	good	n/a
+EOG2:A2	EOG	uV	10.0	10.0	ElectroOculoGram	128	good	n/a
+F3	EEG	uV	10.0	10.0	ElectroEncephaloGram	128	good	n/a
+F4	EEG	uV	10.0	10.0	ElectroEncephaloGram	128	good	n/a
+C3	EEG	uV	10.0	10.0	ElectroEncephaloGram	128	good	n/a
+C4	EEG	uV	10.0	10.0	ElectroEncephaloGram	128	good	n/a
+A1	EEG	uV	10.0	10.0	ElectroEncephaloGram	128	good	n/a
+A2	EEG	uV	10.0	10.0	ElectroEncephaloGram	128	good	n/a
+O1	EEG	uV	10.0	10.0	ElectroEncephaloGram	128	good	n/a
+O2	EEG	uV	10.0	10.0	ElectroEncephaloGram	128	good	n/a
+EMG+	EMG	uV	10.0	10.0	ElectroMyoGram	256	good	n/a
+EMG-	EMG	uV	10.0	10.0	ElectroMyoGram	256	good	n/a

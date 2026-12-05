@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Part 2",
+  "title": "Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Parts 1 and 2",
   "description": "Overnight polysomnographic (PSG) recordings from 15 patients with chronic disorders of consciousness (DOC), forming the second part of a 40-recording collection. Patients were in-patients at a intensive care and rehabilitation center, with DOC due to traumatic, anoxic, vascular, or inflammatory brain injury. Recordings average about 14.7 hours and were acquired with a SOMNOscreen plus PSG system, then converted to BIDS EEG without altering signal values.",
   "methods_description": "Overnight PSG recordings were acquired from the afternoon or evening to the following morning using a SOMNOscreen plus PSG system, with six Ag/AgCl EEG electrodes. Sampling frequency was 256 Hz. EDF files were copied unmodified, with only header date and patient fields anonymised.",
   "license": "CC-BY-4.0",

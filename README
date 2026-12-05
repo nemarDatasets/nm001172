@@ -1,28 +1,28 @@
-# Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Part 2
+# Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Parts 1 and 2
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: Overnight Polysomnographic Records. This deposit contains 15 participant(s); 15 EEG recording(s); task(s): overnightpsg. Source record: https://data.mendeley.com/datasets/cz4mp794z7/2.
-Dataset contains second part of 40 (25-40) PSG recordings of patients with chronic DOC obtained overnight, from the afternoon or evening of the previous day to the morning of the following day. The mean duration of recordings is 14.7 hours (SD = 3.8 hours). The group was made up of in-patients, admitted to Federal Research and Clinical Center of Intensive Care Medicine and Rehabilitology throughout a period of 3 years. Inclusion criteria involved persistent or permanent DOC due to severe acquired brain damage of different etiology, such as traumatic brain injury (TBI), anoxic brain injury (ABI), vascular lesions (VL), and inflammatory diseases (ID). Time since injury substituted less than a year, but not less than one month at the study enrollment. Exclusion criteria comprised age over 70 years old, disability associated with the central nervous system that preceded the insult, epilepsy, myoclonus, hemodynamic instability, the need of mechanical ventilation, which can interfere with sleep. None of the patients received tranquilizers, barbiturates, antipsychotics, or antidepressants. Data were acquired with SOMNOscreen™ plus PSG system. For EEG acquisition six Ag/AgCl electrodes wer
+BIDS (raw) EEG dataset: overnight polysomnographic records of patients with chronic disorders of consciousness (DOC). This deposit contains 38 participant(s); 38 EEG recording(s); task(s): overnightpsg. Source records: https://data.mendeley.com/datasets/7byy6n8fwr/1 (Part 1) and https://data.mendeley.com/datasets/cz4mp794z7/2 (Part 2). The two upstream records are the two halves of one study (their descriptions: recordings 1-24 and 25-40 of 40), published as separate records with the same authors and the same file layout.
+Description of Part 2 (quoted): Dataset contains second part of 40 (25-40) PSG recordings of patients with chronic DOC obtained overnight, from the afternoon or evening of the previous day to the morning of the following day. The mean duration of recordings is 14.7 hours (SD = 3.8 hours). The group was made up of in-patients, admitted to Federal Research and Clinical Center of Intensive Care Medicine and Rehabilitology throughout a period of 3 years. Inclusion criteria involved persistent or permanent DOC due to severe acquired brain damage of different etiology, such as traumatic brain injury (TBI), anoxic brain injury (ABI), vascular lesions (VL), and inflammatory diseases (ID). Time since injury substituted less than a year, but not less than one month at the study enrollment. Exclusion criteria comprised age over 70 years old, disability associated with the central nervous system that preceded the insult, epilepsy, myoclonus, hemodynamic instability, the need of mechanical ventilation, which can interfere with sleep. None of the patients received tranquilizers, barbiturates, antipsychotics, or antidepressants. Data were acquired with SOMNOscreen™ plus PSG system. For EEG acquisition six Ag/AgCl electrodes wer
 
-This BIDS dataset contains 15 recordings (15 EDF) from 15 subject labels, 226.5 h of data in total (measured from the file headers).
+This BIDS dataset contains 38 recordings (38 EDF) from 38 subject labels, 596.4 h of data in total (measured from the file headers): 23 recordings (369.9 h) from Part 1 and 15 recordings (226.5 h) from Part 2.
 
 
 ## Citation and contact
 
-Julia Nekrasova, Mikhail Kanarskii, Dmitriy Yankevich. "Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Part 2". https://data.mendeley.com/datasets/cz4mp794z7/2. This deposit is a signal-identical BIDS conversion of that release.
+Julia Nekrasova, Mikhail Kanarskii, Dmitriy Yankevich. "Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Part 1" (https://data.mendeley.com/datasets/7byy6n8fwr/1) and "..., Part 2" (https://data.mendeley.com/datasets/cz4mp794z7/2). This deposit is a signal-identical BIDS conversion of both releases.
 
 ## Source
-Upstream record: Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Part 2, https://doi.org/10.17632/cz4mp794z7.2 (CC-BY-4.0), retrieved 2026-12-05.
-Participant count: the upstream record's description states no participant count (its other files or its paper may); the 15 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+Upstream records: Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Part 1, https://doi.org/10.17632/7byy6n8fwr.2 (CC-BY-4.0), and Part 2, https://doi.org/10.17632/cz4mp794z7.2 (CC-BY-4.0), both retrieved 2026-12-05.
+Participant count: the two upstream descriptions say that the study holds 40 recordings, 1-24 in Part 1 and 25-40 in Part 2; the upstream file listings hold 23 EDF files in Part 1 (no file for recording 10) and 15 in Part 2 (no file for recording 36), so the tree has 38 subject labels, the recording numbers from the file names (one recording per label). No mapping of labels to participants beyond that was added or inferred.
 
 ## What was converted
 - Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject (and, where present, session and run) labels come from the upstream file and folder names; the task label is explained below.
 - EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
-- The file names carry no task name; the task label `overnightpsg` was taken from the upstream record text (record title: Overnight Polysomnographic Records).
+- The file names carry no task name; the task label `overnightpsg` was taken from the upstream record titles (Overnight Polysomnographic Records).
 
 ## What was left out
-Everything that is not a raw recording is not part of this deposit. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+Files of the upstream records that are not recordings are not part of this deposit (Part 1 also lists 3 .docx files). See the upstream records above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
 
 ## Conversion
 
@@ -35,4 +35,4 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 
 ## At a glance
 
-- 15 participant(s); 15 EEG recording(s); task(s): overnightpsg; device (sidecar): n/a; sampling 256.0 Hz (conversion is signal-identical; details in Conversion above).
+- 38 participant(s); 38 EEG recording(s); task(s): overnightpsg; device (sidecar): n/a; sampling 256.0 Hz (conversion is signal-identical; details in Conversion above).
