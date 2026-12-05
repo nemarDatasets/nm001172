@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Parts 1 and 2",
-  "description": "Overnight polysomnographic (PSG) recordings from 15 patients with chronic disorders of consciousness (DOC), forming the second part of a 40-recording collection. Patients were in-patients at a intensive care and rehabilitation center, with DOC due to traumatic, anoxic, vascular, or inflammatory brain injury. Recordings average about 14.7 hours and were acquired with a SOMNOscreen plus PSG system, then converted to BIDS EEG without altering signal values.",
-  "methods_description": "Overnight PSG recordings were acquired from the afternoon or evening to the following morning using a SOMNOscreen plus PSG system, with six Ag/AgCl EEG electrodes. Sampling frequency was 256 Hz. EDF files were copied unmodified, with only header date and patient fields anonymised.",
+  "description": "Overnight polysomnographic (PSG) recordings from patients with chronic disorders of consciousness resulting from traumatic, anoxic, vascular, or inflammatory brain injury. The BIDS conversion merges two upstream Mendeley Data releases and contains 38 EDF recordings totaling about 596 hours. Recordings span the afternoon or evening through the following morning and were acquired in in-patients at a intensive care and rehabilitology research center.",
+  "methods_description": "Recordings were acquired overnight with a SOMNOscreen plus PSG system, using Ag/AgCl electrodes for EEG. Mean recording duration was about 14.7 hours. Patients were in-patients with persistent DOC, at least one month and less than one year post-injury, and none received tranquilizers, barbiturates, antipsychotics, or antidepressants. EDF files were converted to BIDS unmodified, with only header date and patient fields anonymised.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,12 +16,13 @@
       "term": "EEG"
     },
     {
-      "term": "Polysomnography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
+      "term": "polysomnography"
     },
     {
-      "term": "disorders of consciousness"
+      "term": "Consciousness Disorders",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003244"
     },
     {
       "term": "Sleep",
@@ -49,6 +50,11 @@
       "identifier": "https://nemar.org/dataset/nm001172",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.17632/7byy6n8fwr.2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -57,7 +63,7 @@
     "eeg"
   ],
   "sizes": [
-    "5.77 GB (16 files)"
+    "15.05 GB (39 files)"
   ],
   "formats": [
     ".edf",
@@ -65,5 +71,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "296038b88bb58cc6960a85f787d427babda1a317286d16ea08aafa9c4458c88b"
+  "source_hash": "def71b970bc1a38773bcd37bc50bc4e3ebcdfbdf1f8bfd7fdb5a09f3883e21ee"
 }
