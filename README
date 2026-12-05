@@ -1,4 +1,4 @@
-# Overnight Polysomnographic Records
+# Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Part 2
 
 ## What this dataset is
 
@@ -10,7 +10,7 @@ This BIDS dataset contains 15 recordings (15 EDF) from 15 subject labels, 226.5 
 
 ## Citation and contact
 
-Julia Nekrasova, Mikhail Kanarskii, Dmitriy Yankevich. "Overnight Polysomnographic Records". https://data.mendeley.com/datasets/cz4mp794z7/2. This deposit is a signal-identical BIDS conversion of that release.
+Julia Nekrasova, Mikhail Kanarskii, Dmitriy Yankevich. "Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Part 2". https://data.mendeley.com/datasets/cz4mp794z7/2. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 Upstream record: Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Part 2, https://doi.org/10.17632/cz4mp794z7.2 (CC-BY-4.0), retrieved 2026-12-05.

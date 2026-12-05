@@ -1,5 +1,5 @@
 {
-  "Name": "Overnight Polysomnographic Records",
+  "Name": "Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Part 2",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -17,6 +17,6 @@
   "ReferencesAndLinks": [
     "https://data.mendeley.com/datasets/cz4mp794z7/2"
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
