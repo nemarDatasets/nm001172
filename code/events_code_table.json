@@ -11,11 +11,6 @@
       "description": "Start of measurement (CP1251-encoded Russian 'Старт измерения' SOMNOscreen EDF+ device annotation decoded as Latin-1)",
       "source": "label stored in the EDF+ annotation channel as recorded; the upstream record does not describe it"
     },
-    "Ñâåò Âêë": {
-      "name": "Ñâåò Âêë",
-      "description": "Light On (CP1251-encoded Russian 'Свет Вкл' SOMNOscreen EDF+ device annotation decoded as Latin-1)",
-      "source": "label stored in the EDF+ annotation channel as recorded; the upstream record does not describe it"
-    },
     "Patient Marker": {
       "name": "Patient Marker",
       "description": "Event button/marker recorded in the SOMNOscreen EDF+ annotation channel (no patient-identifying text)",

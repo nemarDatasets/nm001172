@@ -1,3 +1,6 @@
+1.0.8 2026-12-06
+  - Correct sub-25 9-channel description in README to unipolar channels (EOG1, EOG2, F3, F4, C3, C4, O1, O2 plus EMG) and remove unused 'Ñâåò Âêë' entry from README and code/events_code_table.json so event documentation matches the exact markers present across *_events.tsv ('Ñòàðò èçìåðåíèÿ' x37 and 'Patient Marker' x5).
+
 1.0.7 2026-12-06
   - Strip trailing URL from EthicsApprovals so string is character-exact against PMC8041117, retype sub-35 Pleth channel to MISC with matching sidecar channel counts, document exact per-file channel layouts (9/23/24/25 ch), per-channel sampling rates (64/128/256 Hz), and CP1251 Russian SOMNOscreen EDF+ annotations in README and events metadata.
 

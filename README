@@ -20,14 +20,14 @@ Recordings were collected overnight (afternoon/evening to the following morning)
 
 - `24` channels in `29` recordings: unipolar (`F3, F4, C3, C4, O1, O2, A1, A2, EOG1, EOG2`) and bipolar (`F3:A2, F4:A1, C3:A2, C4:A1, O1:A2, O2:A1, EOG1:A2, EOG2:A1, EOG1:A1, EOG2:A2`) derivations, `EMG`, `EMG+`, `EMG-`, and `ECG 2`.
 - `23` channels in `7` recordings: identical layout without `ECG 2` (`ECG 2` is present in `30` of the `38` files).
-- `9` channels in `1` recording (`sub-25`): bipolar derivations (`EOG1:A2, EOG2:A1, F3:A2, F4:A1, C3:A2, C4:A1, O1:A2, O2:A1`) plus `EMG`.
+- `9` channels in `1` recording (`sub-25`): `EMG` plus the 8 unipolar channels (`EOG1, EOG2, F3, F4, C3, C4, O1, O2`; no `:A1/:A2` bipolar derivations).
 - `25` channels in `1` recording (`sub-35`): the 24-channel layout plus photoplethysmogram `Pleth` (typed `MISC`, `128 Hz`, units `n/a`).
 
 `SamplingFrequency: 256.0` in `*_eeg.json` reflects the highest channel sampling rate in each EDF+ data record, while exact per-channel rates are recorded in `*_channels.tsv`: scalp `EEG` channels are `128 Hz` across recordings except `sub-07` where `A2` and `O1` are `64 Hz`; `EOG2` derivations are `128 Hz`; `EOG1`, `EOG1:A1`, and `EOG1:A2` are `256 Hz` in `22` recordings and `128 Hz` in `16` recordings; `EMG`, `EMG+`, `EMG-`, and `ECG 2` are `256 Hz`; and `sub-35` `Pleth` is `128 Hz`. Per-channel hardware filter cutoffs (`HP:0.2Hz LP:35.0Hz` on EEG, `HP:0.2Hz LP:10.0Hz` on EOG, `HP:10.0Hz` + `50 Hz` notch on EMG, `HP:0.2Hz LP:1000.0Hz` + `50 Hz` notch on ECG) and physical units (`uV`, or `n/a` for `Pleth`) in `*_channels.tsv` come directly from each EDF+ channel header. Sample arrays are unchanged from the upstream EDF+ files; EDF header patient/recording fields were anonymized and the header start date was set to `01.01.85`.
 
 ## Events and quality-control derivatives
 
-- `*_events.tsv` and `*_events.json` preserve the EDF+ annotation markers present in 37 of the 38 files (`code/events_code_table.json`). Specifically, `'Ñòàðò èçìåðåíèÿ'` (present in 37 files) and `'Ñâåò Âêë'` are CP1251-encoded Russian SOMNOscreen system labels (`'Старт измерения'` = "Start of measurement" and `'Свет Вкл'` = "Light On") decoded as Latin-1 from the EDF+ annotation channel, alongside 5 `'Patient Marker'` events (zero patient-identifying strings).
+- `*_events.tsv` and `*_events.json` preserve the EDF+ annotation markers present in 37 of the 38 files (`code/events_code_table.json`): specifically `37` instances of `'Ñòàðò èçìåðåíèÿ'` (CP1251-encoded Russian SOMNOscreen system label `'Старт измерения'` = "Start of measurement", one at the start of each of the 37 annotated files) and `5` instances of `'Patient Marker'` (zero patient-identifying strings).
 - `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control report (`summary.json`, `report.html` with inline SVG diagnostics, `dataset_description.json`, and `README.md`) generated during NEMAR curation; it is not upstream data.
 
 ## Licence and ethics approvals
