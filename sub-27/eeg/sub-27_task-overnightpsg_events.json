@@ -25,8 +25,8 @@
     "Description": "The type, category, or name of the event.",
     "LongName": "Event category",
     "Levels": {
-      "Patient Marker": "not documented upstream",
-      "Ñòàðò èçìåðåíèÿ": "not documented upstream"
+      "Patient Marker": "Event button/marker recorded in the SOMNOscreen EDF+ annotation channel (no patient-identifying text)",
+      "Ñòàðò èçìåðåíèÿ": "Start of measurement (CP1251-encoded Russian 'Старт измерения' SOMNOscreen EDF+ device annotation decoded as Latin-1)"
     }
   }
 }

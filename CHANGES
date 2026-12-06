@@ -1,3 +1,6 @@
+1.0.7 2026-12-06
+  - Strip trailing URL from EthicsApprovals so string is character-exact against PMC8041117, retype sub-35 Pleth channel to MISC with matching sidecar channel counts, document exact per-file channel layouts (9/23/24/25 ch), per-channel sampling rates (64/128/256 Hz), and CP1251 Russian SOMNOscreen EDF+ annotations in README and events metadata.
+
 1.0.6 2026-12-06
   - Add verbatim EthicsApprovals and companion publication link (10.1016/j.sleepx.2020.100024), pin Part 1 SourceDatasets URL to v2, populate SOMNOscreen plus hardware metadata and true per-channel EDF filter cutoffs across all 38 recordings, generate 4-file derivatives/neuralreport QC summary, and update README.
 
