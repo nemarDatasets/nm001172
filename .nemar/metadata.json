@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Parts 1 and 2",
-  "description": "Overnight clinical polysomnographic (PSG) recordings from adult inpatients with chronic disorders of consciousness, including vegetative state/unresponsive wakefulness syndrome and minimally conscious state, following traumatic, anoxic, vascular, or inflammatory brain injury. The dataset combines Parts 1 and 2 of a Mendeley Data release and comprises 38 EDF+ recordings totaling about 596 hours. Recordings include scalp EEG, EOG, EMG and, in a subset of patients, ECG, with annotation events and an automated quality-control report.",
-  "methods_description": "Recordings were collected overnight with a SOMNOmedics SOMNOscreen plus PSG system. Six Ag/AgCl scalp EEG electrodes (F3, F4, C3, C4, O1, O2) were referenced to earlobe electrodes (A1, A2) and recorded together with EOG, deltoid EMG and, in some patients, bipolar ECG. Channels were sampled at 128 or 256 Hz with hardware filtering. Data were converted to BIDS with the EDF+ sample arrays unchanged and the headers anonymized.",
+  "description": "Overnight clinical polysomnographic (PSG) recordings from adult inpatients with chronic disorders of consciousness, including vegetative state/unresponsive wakefulness syndrome and minimally conscious state, following traumatic, anoxic, vascular, or inflammatory brain injury. The dataset combines Parts 1 and 2 of a Mendeley Data release and contains 38 EDF+ recordings totaling about 596 hours. Recordings include scalp EEG, EOG, EMG, and optional ECG channels, and are organized in BIDS raw format.",
+  "methods_description": "Recordings were collected overnight with a SOMNOmedics SOMNOscreen plus PSG system using six Ag/AgCl 10-20 scalp EEG electrodes (F3, F4, C3, C4, O1, O2) referenced to earlobe electrodes (A1, A2), plus EOG, deltoid EMG, and optional bipolar ECG. EEG channels were mostly sampled at 128 Hz, while EOG, EMG, and ECG channels were sampled at 128 or 256 Hz. Hardware filters were applied per channel type.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,6 +34,7 @@
     {
       "term": "Persistent Vegetative State",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D018458"
     },
     {
@@ -64,7 +65,7 @@
     {
       "identifier": "10.1016/j.sleepx.2020.100024",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -83,5 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0ea38d4d0ebba214a6f1f04721ce20cbbf30c881811b1c457e3d4896c766057f"
+  "source_hash": "9a10bde49d741a7df60872569f887b3105a33a58a2323e472912d67a2f40619f"
 }
