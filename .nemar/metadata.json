@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Parts 1 and 2",
-  "description": "Overnight clinical polysomnographic (PSG) recordings from adult inpatients with chronic disorders of consciousness, including vegetative state/unresponsive wakefulness syndrome and minimally conscious state, following traumatic, anoxic, vascular, or inflammatory brain injury. The dataset combines Parts 1 and 2 of a Mendeley Data release and contains 38 EDF+ recordings totaling about 596 hours. Recordings include scalp EEG, EOG, EMG, and optional ECG channels, and are organized in BIDS raw format.",
-  "methods_description": "Recordings were collected overnight with a SOMNOmedics SOMNOscreen plus PSG system using six Ag/AgCl 10-20 scalp EEG electrodes (F3, F4, C3, C4, O1, O2) referenced to earlobe electrodes (A1, A2), plus EOG, deltoid EMG, and optional bipolar ECG. EEG channels were mostly sampled at 128 Hz, while EOG, EMG, and ECG channels were sampled at 128 or 256 Hz. Hardware filters were applied per channel type.",
+  "description": "Overnight clinical polysomnographic (PSG) recordings from adult inpatients with chronic disorders of consciousness, including vegetative state/unresponsive wakefulness syndrome and minimally conscious state, following traumatic, anoxic, vascular, or inflammatory brain injury. The dataset combines two Mendeley Data releases (Parts 1 and 2) and comprises 38 EDF+ recordings totaling about 596 hours, with scalp EEG, EOG, EMG and ECG channels. It supports study of sleep architecture in patients with disorders of consciousness.",
+  "methods_description": "Recordings were acquired overnight with a SOMNOmedics SOMNOscreen plus PSG system using six scalp EEG electrodes (F3, F4, C3, C4, O1, O2) referenced to earlobe electrodes (A1, A2), plus EOG, deltoid EMG and optional ECG. Per-channel sampling rates were 64-256 Hz, with hardware filters applied per channel type. Data are stored as EDF+ files with anonymized headers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,16 +15,15 @@
   },
   "keywords": [
     {
-      "term": "polysomnography"
+      "term": "Polysomnography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
     },
     {
       "term": "EEG"
     },
     {
-      "term": "Consciousness Disorders",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003244"
+      "term": "disorders of consciousness"
     },
     {
       "term": "Sleep",
@@ -65,7 +64,7 @@
     {
       "identifier": "10.1016/j.sleepx.2020.100024",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -84,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "9a10bde49d741a7df60872569f887b3105a33a58a2323e472912d67a2f40619f"
+  "source_hash": "0f0e48867ef3004961ee3a9cf0fa7c185334abe51286883dc0262e087b011ce3"
 }
