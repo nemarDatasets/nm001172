@@ -1,42 +1,29 @@
 # Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Parts 1 and 2
 
-## What this dataset is
+## Dataset overview
 
-BIDS (raw) EEG dataset: overnight polysomnographic records of patients with chronic disorders of consciousness (DOC). This deposit contains 38 participant(s); 38 EEG recording(s); task(s): overnightpsg. Source records: https://data.mendeley.com/datasets/7byy6n8fwr/1 (Part 1) and https://data.mendeley.com/datasets/cz4mp794z7/2 (Part 2). The two upstream records are the two halves of one study (their descriptions: recordings 1-24 and 25-40 of 40), published as separate records with the same authors and the same file layout.
-Description of Part 2 (quoted): Dataset contains second part of 40 (25-40) PSG recordings of patients with chronic DOC obtained overnight, from the afternoon or evening of the previous day to the morning of the following day. The mean duration of recordings is 14.7 hours (SD = 3.8 hours). The group was made up of in-patients, admitted to Federal Research and Clinical Center of Intensive Care Medicine and Rehabilitology throughout a period of 3 years. Inclusion criteria involved persistent or permanent DOC due to severe acquired brain damage of different etiology, such as traumatic brain injury (TBI), anoxic brain injury (ABI), vascular lesions (VL), and inflammatory diseases (ID). Time since injury substituted less than a year, but not less than one month at the study enrollment. Exclusion criteria comprised age over 70 years old, disability associated with the central nervous system that preceded the insult, epilepsy, myoclonus, hemodynamic instability, the need of mechanical ventilation, which can interfere with sleep. None of the patients received tranquilizers, barbiturates, antipsychotics, or antidepressants. Data were acquired with SOMNOscreen™ plus PSG system. For EEG acquisition six Ag/AgCl electrodes wer
+Overnight clinical polysomnographic (PSG) recordings in BIDS `raw` EEG format from adult inpatients with chronic disorders of consciousness (vegetative state / unresponsive wakefulness syndrome and minimally conscious state) resulting from traumatic, anoxic, vascular, or inflammatory brain injury at the Federal Research and Clinical Center of Intensive Care Medicine and Rehabilitology (Moscow, Russia). This repository combines both halves of the same Mendeley Data release by Julia Nekrasova, Mikhail Kanarskii, and Dmitriy Yankevich:
 
-This BIDS dataset contains 38 recordings (38 EDF) from 38 subject labels, 596.4 h of data in total (measured from the file headers): 23 recordings (369.9 h) from Part 1 and 15 recordings (226.5 h) from Part 2.
+- Part 1: https://data.mendeley.com/datasets/7byy6n8fwr/2 (`10.17632/7byy6n8fwr.2`, CC-BY-4.0) — 23 EDF+ recordings (`369.86 hours`)
+- Part 2: https://data.mendeley.com/datasets/cz4mp794z7/2 (`10.17632/cz4mp794z7.2`, CC-BY-4.0) — 15 EDF+ recordings (`226.52 hours`)
+- Companion study: Nekrasova et al. (2020), *Sleep Medicine: X*, https://doi.org/10.1016/j.sleepx.2020.100024
 
+Total duration across all 38 EDF+ files (`task-overnightpsg`) is `596.38 hours` measured directly from the EDF headers.
 
-## Citation and contact
+## Participant count and scope
 
-Julia Nekrasova, Mikhail Kanarskii, Dmitriy Yankevich. "Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Part 1" (https://data.mendeley.com/datasets/7byy6n8fwr/1) and "..., Part 2" (https://data.mendeley.com/datasets/cz4mp794z7/2). This deposit is a signal-identical BIDS conversion of both releases.
+Participant count: Upstream descriptions and Nekrasova et al. (2020) report 40 chronic DOC patients (1-24 in Part 1, 25-40 in Part 2), but Mendeley Part 1 omits EDF file 10 (23 files) and Part 2 omits EDF file 36 (15 files), yielding 38 sub-* labels. Each `sub-XX` label preserves the exact patient recording number from the upstream EDF filename (`sub-01` through `sub-40`, excluding `10` and `36`). Three non-recording `.docx` clinical summary documents in Part 1 are not included here and remain available at `10.17632/7byy6n8fwr.2`; `participants.tsv` lists `participant_id` only.
 
-## Source
-Upstream records: Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Part 1, https://doi.org/10.17632/7byy6n8fwr.2 (CC-BY-4.0), and Part 2, https://doi.org/10.17632/cz4mp794z7.2 (CC-BY-4.0), both retrieved 2026-12-05.
-Participant count: the two upstream descriptions say that the study holds 40 recordings, 1-24 in Part 1 and 25-40 in Part 2; the upstream file listings hold 23 EDF files in Part 1 (no file for recording 10) and 15 in Part 2 (no file for recording 36), so the tree has 38 subject labels, the recording numbers from the file names (one recording per label). No mapping of labels to participants beyond that was added or inferred.
+## Acquisition and BIDS conversion
 
-## What was converted
-- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject (and, where present, session and run) labels come from the upstream file and folder names; the task label is explained below.
-- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
-- The file names carry no task name; the task label `overnightpsg` was taken from the upstream record titles (Overnight Polysomnographic Records).
+Recordings were collected overnight (afternoon/evening to the following morning) using a `SOMNOmedics SOMNOscreen plus` PSG system (`50 Hz` mains). Six Ag/AgCl scalp EEG electrodes (`F3`, `F4`, `C3`, `C4`, `O1`, `O2` in the 10-20 system) referenced to earlobe electrodes (`A1`, `A2`) were recorded alongside cross-montage EOG (`EOG1`, `EOG2`), deltoid EMG, and (in a subset of patients) bipolar ECG. Within the EDF+ data records, EEG and `EOG2` channels are sampled at `128 Hz` while `EOG1`, `EMG`, and `ECG` channels are sampled at `256 Hz` (`SamplingFrequency: 256.0` in `*_eeg.json`). Per-channel hardware filter cutoffs (`HP:0.2Hz LP:35.0Hz` on EEG, `HP:0.2Hz LP:10.0Hz` on EOG, `HP:10.0Hz` + `50 Hz` notch on EMG, `HP:0.2Hz LP:1000.0Hz` + `50 Hz` notch on ECG) and physical units (`uV`) in `*_channels.tsv` are extracted directly from each EDF+ channel header. The binary sample arrays are unchanged from the upstream EDF+ files; EDF header patient/recording fields were anonymized and the header start date was set to `01.01.85`.
 
-## What was left out
-Files of the upstream records that are not recordings are not part of this deposit (Part 1 also lists 3 .docx files). See the upstream records above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+## Events and quality-control derivatives
 
-## Conversion
+- `*_events.tsv` and `*_events.json` preserve the EDF+ annotation markers recorded in 37 of the 38 files; provenance for each raw marker string is recorded in `code/events_code_table.json` (`not documented upstream` where the Mendeley release and companion article do not define internal device strings).
+- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control report (`summary.json`, `report.html` with inline SVG diagnostics, `dataset_description.json`, and `README.md`) generated during NEMAR curation; it is not upstream data.
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 256.0 Hz.
+## Licence and ethics approvals
 
-## Licence and ethics status (2026-12-05)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: not stated in the source metadata converted here.
-
-## At a glance
-
-- 38 participant(s); 38 EEG recording(s); task(s): overnightpsg; device (sidecar): n/a; sampling 256.0 Hz (conversion is signal-identical; details in Conversion above).
-
-## Events
-The `*_events.tsv` files hold the event markers and scored annotations of the recordings. The `*_events.json` files document the columns and the event codes. Every code meaning is taken from the upstream record, paper or files listed in `code/events_code_table.json`, which quotes the sentence or file each meaning comes from; a code whose meaning the upstream material does not state is kept as recorded and described as "not documented upstream".
-<!-- enrich_events -->
+- Licence: `CC-BY-4.0` (matching both upstream Mendeley Data v2 records).
+- Ethics approval (`dataset_description.json` `EthicsApprovals`): This study was carried out in compliance with the Declaration of Helsinki and was approved by the Ethical Committee of Federal Research and Clinical Center of Intensive Care Medicine and Rehabilitology. Patients’ relatives provided written informed consent for the participation in the study. (https://doi.org/10.1016/j.sleepx.2020.100024)

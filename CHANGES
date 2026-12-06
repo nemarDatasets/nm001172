@@ -1,3 +1,6 @@
+1.0.6 2026-12-06
+  - Add verbatim EthicsApprovals and companion publication link (10.1016/j.sleepx.2020.100024), pin Part 1 SourceDatasets URL to v2, populate SOMNOscreen plus hardware metadata and true per-channel EDF filter cutoffs across all 38 recordings, generate 4-file derivatives/neuralreport QC summary, and update README.
+
 1.0.5 2026-12-05
   - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (82 of 82 entries are "not documented upstream") (enrich_events).
 
