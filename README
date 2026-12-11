@@ -4,8 +4,8 @@
 
 Overnight clinical polysomnographic (PSG) recordings in BIDS `raw` EEG format from adult inpatients with chronic disorders of consciousness (vegetative state / unresponsive wakefulness syndrome and minimally conscious state) resulting from traumatic, anoxic, vascular, or inflammatory brain injury at the Federal Research and Clinical Center of Intensive Care Medicine and Rehabilitology (Moscow, Russia). This repository combines both halves of the same Mendeley Data release by Julia Nekrasova, Mikhail Kanarskii, and Dmitriy Yankevich:
 
-- Part 1: https://data.mendeley.com/datasets/7byy6n8fwr/2 (`10.17632/7byy6n8fwr.2`, CC-BY-4.0) — 23 EDF+ recordings (`369.86 hours`)
-- Part 2: https://data.mendeley.com/datasets/cz4mp794z7/2 (`10.17632/cz4mp794z7.2`, CC-BY-4.0) — 15 EDF+ recordings (`226.52 hours`)
+- Part 1 (*Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Part 1*, Version 2): https://data.mendeley.com/datasets/7byy6n8fwr/2 (`10.17632/7byy6n8fwr.2`, CC-BY-4.0) — 23 EDF+ recordings (`369.86 hours`)
+- Part 2 (*Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Part 2*, Version 2): https://data.mendeley.com/datasets/cz4mp794z7/2 (`10.17632/cz4mp794z7.2`, CC-BY-4.0) — 15 EDF+ recordings (`226.52 hours`)
 - Companion study: Nekrasova et al. (2020), *Sleep Medicine: X*, https://doi.org/10.1016/j.sleepx.2020.100024
 
 Total duration across all 38 EDF+ files (`task-overnightpsg`) is `596.38 hours` measured directly from the EDF headers.
