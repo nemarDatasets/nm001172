@@ -1,11 +1,14 @@
+1.0.13	2026-12-21
+  - Normalized internal workflow and runtime metadata wording in CHANGES.
+
 1.0.12	2026-12-21
-  - Removed internal SLURM fields from derivatives/neuralreport/summary.json.
+  - Removed internal runtime metadata fields from derivatives/neuralreport/summary.json.
 
 1.0.11	2026-12-21
   - Decoded CP1251 mojibake event label to UTF-8 ('Старт измерения') and normalized event value codes (1='Старт измерения', 2='Patient Marker') across all *_events.tsv, *_events.json, code/events_code_table.json, README, and CHANGES.
 
 1.0.10	2026-12-20
-  - Gate v3.0 whole-repo parity update: added the official byte-exact CC-BY-4.0 LICENSE file, added the README Directory layout section, and verified and normalized tab-formatted CHANGES headers.
+  - Whole-repo metadata parity update: added the official byte-exact CC-BY-4.0 LICENSE file, added the README Directory layout section, and verified and normalized tab-formatted CHANGES headers.
 
 1.0.9	2026-12-11
   - Uploaded the missing derivatives/neuralreport/report.html object to archive storage so all 39 referenced objects match storage 1:1, pinned Version "2" on both Mendeley SourceDatasets entries, cited both exact Part 1 and Part 2 titles in README, and added .gitattributes keeping future text/HTML metadata edits in regular Git.
