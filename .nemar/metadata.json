@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Parts 1 and 2",
-  "description": "Overnight clinical polysomnographic (PSG) recordings from 38 adult inpatients with chronic disorders of consciousness, including vegetative state/unresponsive wakefulness syndrome and minimally conscious state, following traumatic, anoxic, vascular, or inflammatory brain injury. The dataset combines Parts 1 and 2 of a Mendeley Data release and totals about 596 hours of EDF+ recordings in BIDS format. Recordings include scalp EEG, EOG, EMG and, in most files, ECG.",
-  "methods_description": "Recordings were made overnight with a SOMNOmedics SOMNOscreen plus PSG system. Six Ag/AgCl scalp EEG electrodes (F3, F4, C3, C4, O1, O2) were referenced to earlobe electrodes (A1, A2). Additional channels were EOG, deltoid EMG and optional bipolar ECG. EEG channels were sampled at 128 Hz, while EOG, EMG and ECG channels were sampled at 128 or 256 Hz. Hardware filters were applied per channel type.",
+  "description": "Overnight clinical polysomnography (PSG) recordings from adult inpatients with chronic disorders of consciousness, including vegetative state/unresponsive wakefulness syndrome and minimally conscious state. Causes were traumatic, anoxic, vascular, or inflammatory brain injury. The dataset combines Parts 1 and 2 of a Mendeley Data release and comprises 38 EDF+ recordings totaling about 596 hours. Recordings were made at the Federal Research and Clinical Center of Intensive Care Medicine and Rehabilitology in Moscow.",
+  "methods_description": "Recordings were collected overnight with a SOMNOmedics SOMNOscreen plus PSG system. Six scalp EEG electrodes (F3, F4, C3, C4, O1, O2) were referenced to earlobe electrodes (A1, A2). The montage also included EOG, deltoid EMG, and optional ECG channels. Per-channel sampling rates were 64, 128, or 256 Hz, with hardware filters applied per channel type.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -65,7 +65,7 @@
     {
       "identifier": "10.1016/j.sleepx.2020.100024",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -84,5 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "46452304defe07909007f1178b50580dbdc19c285f50b0b8fc4d78424e6d8338"
+  "source_hash": "866b76e13047b18012bb2755457e8bfa779ccb8f5a5260551dccb97ad2ad04f3"
 }
