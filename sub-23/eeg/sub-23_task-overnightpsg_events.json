@@ -17,16 +17,16 @@
     "Description": "The event code (also known as trigger code or event ID) associated with the event.",
     "LongName": "Event marker value",
     "Levels": {
-      "1": "not documented upstream",
-      "2": "not documented upstream"
+      "1": "Старт измерения (Start of measurement, SOMNOscreen EDF+ device annotation)",
+      "2": "Patient Marker (event button marker recorded in the EDF+ annotation channel)"
     }
   },
   "trial_type": {
     "Description": "The type, category, or name of the event.",
     "LongName": "Event category",
     "Levels": {
-      "Patient Marker": "Event button/marker recorded in the SOMNOscreen EDF+ annotation channel (no patient-identifying text)",
-      "Ñòàðò èçìåðåíèÿ": "Start of measurement (CP1251-encoded Russian 'Старт измерения' SOMNOscreen EDF+ device annotation decoded as Latin-1)"
+      "Старт измерения": "Start of measurement (CP1251-encoded Russian SOMNOscreen EDF+ device annotation decoded to UTF-8)",
+      "Patient Marker": "Event button/marker recorded in the SOMNOscreen EDF+ annotation channel"
     }
   }
 }

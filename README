@@ -89,7 +89,7 @@ Recordings were collected overnight (afternoon/evening to the following morning)
 
 ## Events and quality-control derivatives
 
-- `*_events.tsv` and `*_events.json` preserve the EDF+ annotation markers present in 37 of the 38 files (`code/events_code_table.json`): specifically `37` instances of `'Ñòàðò èçìåðåíèÿ'` (CP1251-encoded Russian SOMNOscreen system label `'Старт измерения'` = "Start of measurement", one at the start of each of the 37 annotated files) and `5` instances of `'Patient Marker'` (zero patient-identifying strings).
+- `*_events.tsv` and `*_events.json` preserve the EDF+ annotation markers present in 37 of the 38 files (`code/events_code_table.json`): specifically `37` instances of `'Старт измерения'` (`value=1`, "Start of measurement", Russian SOMNOscreen system label decoded from CP1251 to UTF-8, one at the start of each of the 37 annotated files) and `5` instances of `'Patient Marker'` (`value=2`) (zero patient-identifying strings).
 - `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control report (`summary.json`, `report.html` with inline SVG diagnostics, `dataset_description.json`, and `README.md`) generated during NEMAR curation; it is not upstream data.
 
 ## Licence and ethics approvals

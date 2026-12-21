@@ -1,4 +1,4 @@
 onset	duration	trial_type	value	sample
-0.0	0.0	Ñòàðò èçìåðåíèÿ	2	0
-48.0	0.0	Patient Marker	1	12288
-91.0	0.0	Patient Marker	1	23296
+0.0	0.0	Старт измерения	1	0
+48.0	0.0	Patient Marker	2	12288
+91.0	0.0	Patient Marker	2	23296

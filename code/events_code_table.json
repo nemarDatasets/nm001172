@@ -2,19 +2,21 @@
   "dataset_id": "nm001172",
   "sources": [
     {
-      "note": "Mendeley Data records named in dataset_description.json (SourceDatasets); their descriptions state the study but define no event labels (checked in the README of this dataset, which quotes them)"
+      "note": "Mendeley Data records named in dataset_description.json (SourceDatasets) describe the study but define no EDF+ event labels; labels below are decoded directly from the EDF+ annotation channel (CP1251 to UTF-8)."
     }
   ],
   "trial_type": {
-    "Ñòàðò èçìåðåíèÿ": {
-      "name": "Ñòàðò èçìåðåíèÿ",
-      "description": "Start of measurement (CP1251-encoded Russian 'Старт измерения' SOMNOscreen EDF+ device annotation decoded as Latin-1)",
-      "source": "label stored in the EDF+ annotation channel as recorded; the upstream record does not describe it"
+    "Старт измерения": {
+      "name": "Старт измерения",
+      "value": "1",
+      "description": "Start of measurement (Russian SOMNOscreen EDF+ device annotation decoded from CP1251 to UTF-8)",
+      "source": "label stored in the EDF+ annotation channel as recorded; upstream record does not document event codes"
     },
     "Patient Marker": {
       "name": "Patient Marker",
+      "value": "2",
       "description": "Event button/marker recorded in the SOMNOscreen EDF+ annotation channel (no patient-identifying text)",
-      "source": "label stored in the EDF+ annotation channel as recorded; the upstream record does not describe it"
+      "source": "label stored in the EDF+ annotation channel as recorded; upstream record does not document event codes"
     }
   },
   "value": {
@@ -28,5 +30,9 @@
       "description": "not documented upstream",
       "source": "integer assigned to the label by the converter (mne-bids event ids); not an upstream code"
     }
+  },
+  "value_map": {
+    "1": "Старт измерения",
+    "2": "Patient Marker"
   }
 }
