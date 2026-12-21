@@ -1,3 +1,6 @@
+1.0.12	2026-12-21
+  - Removed internal SLURM fields from derivatives/neuralreport/summary.json.
+
 1.0.11	2026-12-21
   - Decoded CP1251 mojibake event label to UTF-8 ('Старт измерения') and normalized event value codes (1='Старт измерения', 2='Patient Marker') across all *_events.tsv, *_events.json, code/events_code_table.json, README, and CHANGES.
 
