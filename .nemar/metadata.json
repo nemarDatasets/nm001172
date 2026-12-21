@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Parts 1 and 2",
-  "description": "Overnight clinical polysomnography (PSG) recordings from adult inpatients with chronic disorders of consciousness, including vegetative state/unresponsive wakefulness syndrome and minimally conscious state. Causes were traumatic, anoxic, vascular, or inflammatory brain injury. The dataset combines Parts 1 and 2 of a Mendeley Data release and comprises 38 EDF+ recordings totaling about 596 hours. Recordings were made at the Federal Research and Clinical Center of Intensive Care Medicine and Rehabilitology in Moscow.",
-  "methods_description": "Recordings were collected overnight with a SOMNOmedics SOMNOscreen plus PSG system. Six scalp EEG electrodes (F3, F4, C3, C4, O1, O2) were referenced to earlobe electrodes (A1, A2). The montage also included EOG, deltoid EMG, and optional ECG channels. Per-channel sampling rates were 64, 128, or 256 Hz, with hardware filters applied per channel type.",
+  "description": "Overnight clinical polysomnographic (PSG) recordings from 38 adult inpatients with chronic disorders of consciousness, including vegetative state/unresponsive wakefulness syndrome and minimally conscious state, following traumatic, anoxic, vascular, or inflammatory brain injury. The dataset combines two Mendeley Data releases (Parts 1 and 2) and totals about 596 hours of EDF+ recordings. It includes scalp EEG, EOG, EMG and ECG channels and supports study of sleep architecture in disorders of consciousness.",
+  "methods_description": "Recordings were collected overnight with a SOMNOmedics SOMNOscreen plus PSG system. Six Ag/AgCl 10-20 scalp EEG electrodes (F3, F4, C3, C4, O1, O2) were referenced to earlobe electrodes (A1, A2). Cross-montage EOG, deltoid EMG and optional ECG were also recorded. Scalp EEG channels were sampled mainly at 128 Hz, and EMG and ECG at 256 Hz. Hardware filters were applied per channel type.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -84,5 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "866b76e13047b18012bb2755457e8bfa779ccb8f5a5260551dccb97ad2ad04f3"
+  "source_hash": "2d71164344763317a9b892bfe5e7cb009e014a88a96d8683aa4f088e9b7901fe"
 }
