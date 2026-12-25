@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Parts 1 and 2",
-  "description": "Overnight clinical polysomnographic (PSG) recordings from 38 adult inpatients with chronic disorders of consciousness, including vegetative state/unresponsive wakefulness syndrome and minimally conscious state, following traumatic, anoxic, vascular, or inflammatory brain injury. The dataset combines two Mendeley Data records (Parts 1 and 2) and totals about 596 hours of EDF+ recordings, with scalp EEG, EOG, EMG, and ECG channels. It supports study of sleep architecture in patients with disorders of consciousness.",
-  "methods_description": "Recordings were collected overnight with a SOMNOmedics SOMNOscreen plus PSG system. Six scalp EEG electrodes (F3, F4, C3, C4, O1, O2) were referenced to earlobe electrodes (A1, A2). The montage also included EOG, deltoid EMG, and optional ECG. Channel sampling rates were 64-256 Hz. Hardware filters were applied per channel type. Data are stored as unchanged EDF+ files with anonymized headers, and annotation markers are preserved as BIDS events.",
+  "description": "Overnight clinical polysomnographic (PSG) recordings from 38 adult inpatients with chronic disorders of consciousness (vegetative state/unresponsive wakefulness syndrome and minimally conscious state) after traumatic, anoxic, vascular, or inflammatory brain injury. The dataset combines both parts of the original Mendeley Data release in BIDS format. It contains about 596 hours of EDF+ recordings with scalp EEG, EOG, EMG, and ECG channels.",
+  "methods_description": "Recordings were made overnight with a SOMNOmedics SOMNOscreen plus PSG system. Six scalp EEG electrodes (F3, F4, C3, C4, O1, O2) were referenced to earlobe electrodes (A1, A2). The montage also included cross-montage EOG, deltoid EMG, and optional bipolar ECG. EEG channels were mostly sampled at 128 Hz, and some EOG, EMG, and ECG channels at 256 Hz. Hardware filters were applied per channel type.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,9 +15,7 @@
   },
   "keywords": [
     {
-      "term": "Polysomnography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
+      "term": "polysomnography"
     },
     {
       "term": "EEG"
@@ -26,14 +24,11 @@
       "term": "disorders of consciousness"
     },
     {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+      "term": "sleep"
     },
     {
       "term": "Persistent Vegetative State",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D018458"
     },
     {
@@ -83,5 +78,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "58bcec44259a14886e62eb5ba8df30e8288b018bf06ce88cb1c04c4a37f352b9"
+  "source_hash": "0832eb982ca68e760b9bf4fabab54dda18945dc0806fbe14ef0fa4f002c30c25"
 }
