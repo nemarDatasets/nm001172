@@ -107,3 +107,5 @@ Recordings were collected overnight (afternoon/evening to the following morning)
 
 - Licence: `CC-BY-4.0` (matching both upstream Mendeley Data v2 records).
 - Ethics approval (from Nekrasova et al., 2020, https://doi.org/10.1016/j.sleepx.2020.100024, recorded verbatim in `dataset_description.json` `EthicsApprovals`): "This study was carried out in compliance with the Declaration of Helsinki and was approved by the Ethical Committee of Federal Research and Clinical Center of Intensive Care Medicine and Rehabilitology. Patients’ relatives provided written informed consent for the participation in the study."
+
+Note on overnight timing: True clock time of day is lost after date and time anonymization of the overnight EDF+ recordings.

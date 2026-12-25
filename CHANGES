@@ -1,3 +1,6 @@
+1.0.18	2026-12-25
+	- Added a sentence in README noting that true clock time of day is lost after date and time anonymization of the overnight EDF+ recordings.
+
 1.0.17	2026-12-25
 	- Clarified in README that diagnosis/etiology and sleep-stage scoring are not supplied in the source deposit and that each DataCite registry record lists only the lead creator (Julia Nekrasova) of the three study authors.
 
