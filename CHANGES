@@ -1,3 +1,6 @@
+1.0.16	2026-12-25
+  - Corrected the participant_id description in participants.json to match the README: recording 36 exists upstream but is not included here.
+
 1.0.15	2026-12-25
   - Corrected the README scope statement: Mendeley Part 2 lists 16 EDF files, and 36.edf is present upstream but not included here (earlier text said Part 2 omits it). No recording was changed.
 

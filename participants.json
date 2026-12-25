@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "Subject label: sub- followed by the recording number used in the upstream EDF file name. Numbers 10 and 36 are absent because the upstream records do not contain those files."
+    "Description": "Subject label: sub- followed by the recording number used in the upstream EDF file name. Number 10 is absent because the upstream records contain no such file; number 36 is absent because the upstream file 36.edf is not included in this dataset."
   }
 }
