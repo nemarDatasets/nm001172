@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "Subject label taken from the upstream file or folder names"
+    "Description": "Subject label: sub- followed by the recording number used in the upstream EDF file name. Numbers 10 and 36 are absent because the upstream records do not contain those files."
   }
 }

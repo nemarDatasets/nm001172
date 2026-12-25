@@ -1,3 +1,9 @@
+1.0.14	2026-12-25
+  - Regenerated the quality-control report for the current revision and stored report.html in regular Git instead of as an annexed object.
+  - Added a Source section to the README with the URL, DOI and version of both upstream records, and stated the anonymised EDF start time.
+  - Corrected the README counts of EOG1:A1 and EOG1:A2 sampling rates (21 recordings at 256 Hz, not 22) and noted that notch filters are stated only in the EDF+ headers.
+  - Completed the participant_id description in participants.json. No recording was changed.
+
 1.0.13	2026-12-21
   - Normalized internal workflow and runtime metadata wording in CHANGES.
 

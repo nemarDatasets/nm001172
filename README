@@ -10,6 +10,15 @@ Overnight clinical polysomnographic (PSG) recordings in BIDS `raw` EEG format fr
 
 Total duration across all 38 EDF+ files (`task-overnightpsg`) is `596.38 hours` measured directly from the EDF headers.
 
+## Source
+
+This dataset redistributes two Mendeley Data records by Julia Nekrasova, Mikhail Kanarskii and Dmitriy Yankevich, both under CC-BY-4.0:
+
+- Part 1, Version 2: https://data.mendeley.com/datasets/7byy6n8fwr/2, DOI https://doi.org/10.17632/7byy6n8fwr.2
+- Part 2, Version 2: https://data.mendeley.com/datasets/cz4mp794z7/2, DOI https://doi.org/10.17632/cz4mp794z7.2
+
+The dataset name joins the two record titles, which differ only in the part number. The recordings are described in Nekrasova et al. (2020), *Sleep Medicine: X*, https://doi.org/10.1016/j.sleepx.2020.100024.
+
 ## Directory layout
 
 The dataset-facing repository layout is:
@@ -85,12 +94,12 @@ Recordings were collected overnight (afternoon/evening to the following morning)
 - `9` channels in `1` recording (`sub-25`): `EMG` plus the 8 unipolar channels (`EOG1, EOG2, F3, F4, C3, C4, O1, O2`; no `:A1/:A2` bipolar derivations).
 - `25` channels in `1` recording (`sub-35`): the 24-channel layout plus photoplethysmogram `Pleth` (typed `MISC`, `128 Hz`, units `n/a`).
 
-`SamplingFrequency: 256.0` in `*_eeg.json` reflects the highest channel sampling rate in each EDF+ data record, while exact per-channel rates are recorded in `*_channels.tsv`: scalp `EEG` channels are `128 Hz` across recordings except `sub-07` where `A2` and `O1` are `64 Hz`; `EOG2` derivations are `128 Hz`; `EOG1`, `EOG1:A1`, and `EOG1:A2` are `256 Hz` in `22` recordings and `128 Hz` in `16` recordings; `EMG`, `EMG+`, `EMG-`, and `ECG 2` are `256 Hz`; and `sub-35` `Pleth` is `128 Hz`. Per-channel hardware filter cutoffs (`HP:0.2Hz LP:35.0Hz` on EEG, `HP:0.2Hz LP:10.0Hz` on EOG, `HP:10.0Hz` + `50 Hz` notch on EMG, `HP:0.2Hz LP:1000.0Hz` + `50 Hz` notch on ECG) and physical units (`uV`, or `n/a` for `Pleth`) in `*_channels.tsv` come directly from each EDF+ channel header. Sample arrays are unchanged from the upstream EDF+ files; EDF header patient/recording fields were anonymized and the header start date was set to `01.01.85`.
+`SamplingFrequency: 256.0` in `*_eeg.json` reflects the highest channel sampling rate in each EDF+ data record, while exact per-channel rates are recorded in `*_channels.tsv`: scalp `EEG` channels are `128 Hz` across recordings except `sub-07` where `A2` and `O1` are `64 Hz`; `EOG2` derivations are `128 Hz`; `EOG1` is `256 Hz` in `22` recordings and `128 Hz` in `16`; its derivations `EOG1:A1` and `EOG1:A2`, absent from `sub-25`, are `256 Hz` in `21` recordings and `128 Hz` in `16`; `EMG`, `EMG+`, `EMG-`, and `ECG 2` are `256 Hz`; and `sub-35` `Pleth` is `128 Hz`. Per-channel hardware filter cutoffs (`HP:0.2Hz LP:35.0Hz` on EEG, `HP:0.2Hz LP:10.0Hz` on EOG, `HP:10.0Hz` + `50 Hz` notch on EMG, `HP:0.2Hz LP:1000.0Hz` + `50 Hz` notch on ECG) and physical units (`uV`, or `n/a` for `Pleth`) in `*_channels.tsv` come directly from each EDF+ channel header; the notch filters are stated only in the EDF+ headers, not in `*_channels.tsv`. Sample arrays are unchanged from the upstream EDF+ files; EDF header patient/recording fields were anonymized, the header start date was set to `01.01.85` and the start time to `00.00.00`.
 
 ## Events and quality-control derivatives
 
 - `*_events.tsv` and `*_events.json` preserve the EDF+ annotation markers present in 37 of the 38 files (`code/events_code_table.json`): specifically `37` instances of `'Старт измерения'` (`value=1`, "Start of measurement", Russian SOMNOscreen system label decoded from CP1251 to UTF-8, one at the start of each of the 37 annotated files) and `5` instances of `'Patient Marker'` (`value=2`) (zero patient-identifying strings).
-- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control report (`summary.json`, `report.html` with inline SVG diagnostics, `dataset_description.json`, and `README.md`) generated during NEMAR curation; it is not upstream data.
+- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control report (`summary.json`, `report.html`, `dataset_description.json`, and `README.md`) generated during NEMAR curation; it is not upstream data.
 
 ## Licence and ethics approvals
 
