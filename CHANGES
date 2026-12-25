@@ -1,3 +1,6 @@
+1.0.15	2026-12-25
+  - Corrected the README scope statement: Mendeley Part 2 lists 16 EDF files, and 36.edf is present upstream but not included here (earlier text said Part 2 omits it). No recording was changed.
+
 1.0.14	2026-12-25
   - Regenerated the quality-control report for the current revision and stored report.html in regular Git instead of as an annexed object.
   - Added a Source section to the README with the URL, DOI and version of both upstream records, and stated the anonymised EDF start time.
