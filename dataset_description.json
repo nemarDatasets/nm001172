@@ -28,6 +28,7 @@
   "Version": "1.0.19",
   "HowToAcknowledge": "Please cite both Mendeley Data records (10.17632/7byy6n8fwr.2 and 10.17632/cz4mp794z7.2) and the accompanying study (10.1016/j.sleepx.2020.100024).",
   "EthicsApprovals": [
-    "This study was carried out in compliance with the Declaration of Helsinki and was approved by the Ethical Committee of Federal Research and Clinical Center of Intensive Care Medicine and Rehabilitology. Patients\u2019 relatives provided written informed consent for the participation in the study."
-  ]
+    "This study was carried out in compliance with the Declaration of Helsinki and was approved by the Ethical Committee of Federal Research and Clinical Center of Intensive Care Medicine and Rehabilitology. Patients’ relatives provided written informed consent for the participation in the study."
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001172"
 }
