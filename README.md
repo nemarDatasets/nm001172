@@ -1,4 +1,6 @@
-# Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Parts 1 and 2
+# Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Part 1
+
+**Combined BIDS release of Parts 1 and 2.** This copy contains 38 raw overnight polysomnography recordings from patients with chronic disorders of consciousness. It includes all 23 available EDFs from Part 1 and 15 of the 16 from Part 2. The dataset title follows the first Mendeley record.
 
 ## Dataset overview
 
@@ -17,75 +19,21 @@ This dataset redistributes two Mendeley Data records by Julia Nekrasova, Mikhail
 - Part 1, Version 2: https://data.mendeley.com/datasets/7byy6n8fwr/2, DOI https://doi.org/10.17632/7byy6n8fwr.2
 - Part 2, Version 2: https://data.mendeley.com/datasets/cz4mp794z7/2, DOI https://doi.org/10.17632/cz4mp794z7.2
 
-The dataset name joins the two record titles, which differ only in the part number. The recordings are described in Nekrasova et al. (2020), *Sleep Medicine: X*, https://doi.org/10.1016/j.sleepx.2020.100024. Note that each DataCite registry record lists only the lead creator (Julia Nekrasova), whereas the full study authorship in `Authors` lists all three authors (Julia Nekrasova, Mikhail Kanarskii, and Dmitriy Yankevich).
+The recordings are described in Nekrasova et al. (2020), *Sleep Medicine: X*, https://doi.org/10.1016/j.sleepx.2020.100024. Both Mendeley records list Julia Nekrasova, Mikhail Kanarskii and Dmitriy Yankevich as contributors. The `Authors` field follows those lists. DataCite lists Julia Nekrasova alone as creator.
 
-Diagnosis/etiology and sleep-stage scoring are not supplied in this source deposit; `participants.tsv` contains `participant_id` only.
+Both Mendeley records direct readers to the Supplementary Data folder in Part 1 for demographic and clinical information. This BIDS copy omits the supplementary documents and contains no diagnosis, etiology or sleep-stage scores. Its `participants.tsv` contains only `participant_id`.
 
 ## Directory layout
 
-The dataset-facing repository layout is:
-
-```text
-.
-├── LICENSE
-├── README
-├── CHANGES
-├── dataset_description.json
-├── participants.tsv
-├── participants.json
-├── code/
-│   └── events_code_table.json
-├── derivatives/
-│   └── neuralreport/
-│       ├── README.md
-│       ├── dataset_description.json
-│       ├── report.html
-│       └── summary.json
-├── sub-01/
-├── sub-02/
-├── sub-03/
-├── sub-04/
-├── sub-05/
-├── sub-06/
-├── sub-07/
-├── sub-08/
-├── sub-09/
-├── sub-11/
-├── sub-12/
-├── sub-13/
-├── sub-14/
-├── sub-15/
-├── sub-16/
-├── sub-17/
-├── sub-18/
-├── sub-19/
-├── sub-20/
-├── sub-21/
-├── sub-22/
-├── sub-23/
-├── sub-24/
-├── sub-25/
-├── sub-26/
-├── sub-27/
-├── sub-28/
-├── sub-29/
-├── sub-30/
-├── sub-31/
-├── sub-32/
-├── sub-33/
-├── sub-34/
-├── sub-35/
-├── sub-37/
-├── sub-38/
-├── sub-39/
-└── sub-40/
-```
-
-The subject directories are exactly `sub-01` through `sub-40` except for `sub-10` (no upstream file) and `sub-36` (upstream file not included here); there are 38 subject directories in total. No other dataset-facing top-level paths are present.
+- Each `sub-*/eeg/` directory contains one EDF+ recording, an EEG JSON sidecar and a channel table. The 37 recordings with markers also have event tables and event dictionaries.
+- The root contains the dataset description, participant table and dictionary, README, licence and change history.
+- `code/events_code_table.json` describes marker codes. The quality-control report is in `derivatives/neuralreport/`.
 
 ## Participant count and scope
 
-Participant count: Upstream descriptions and Nekrasova et al. (2020) report 40 chronic DOC patients (1-24 in Part 1, 25-40 in Part 2), but Mendeley Part 1 has no EDF file 10 (23 EDF files, all included). Part 2 has 16 EDF files, of which 15 are included: `36.edf` is listed upstream at `10.17632/cz4mp794z7.2` but is not part of this repository. This gives 38 sub-* labels. Each `sub-XX` label preserves the exact patient recording number from the upstream EDF filename (`sub-01` through `sub-40`, excluding `10` and `36`). Three non-recording `.docx` clinical summary documents in Part 1 are not included here and remain available at `10.17632/7byy6n8fwr.2`; `participants.tsv` lists `participant_id` only.
+The study describes 40 patients. Part 1 covers numbers 1–24, but its file list has no `10.edf`. Part 2 covers numbers 25–40. Its `36.edf` was absent from the original 15-file BIDS conversion of Part 2. The conversion history gives no reason for that omission. The file is listed in the [Part 2 source](https://data.mendeley.com/datasets/cz4mp794z7/2).
+
+The 38 subject directories use the two-digit recording numbers, with gaps at 10 and 36. The task label `overnightpsg` denotes overnight polysomnography. The three omitted Word documents in Part 1 cover demographic and clinical characteristics, radiological characterization and software for sleep pattern analysis.
 
 ## Acquisition, channel layouts, and sampling rates
 
@@ -96,7 +44,7 @@ Recordings were collected overnight (afternoon/evening to the following morning)
 - `9` channels in `1` recording (`sub-25`): `EMG` plus the 8 unipolar channels (`EOG1, EOG2, F3, F4, C3, C4, O1, O2`; no `:A1/:A2` bipolar derivations).
 - `25` channels in `1` recording (`sub-35`): the 24-channel layout plus photoplethysmogram `Pleth` (typed `MISC`, `128 Hz`, units `n/a`).
 
-`SamplingFrequency: 256.0` in `*_eeg.json` reflects the highest channel sampling rate in each EDF+ data record, while exact per-channel rates are recorded in `*_channels.tsv`: scalp `EEG` channels are `128 Hz` across recordings except `sub-07` where `A2` and `O1` are `64 Hz`; `EOG2` derivations are `128 Hz`; `EOG1` is `256 Hz` in `22` recordings and `128 Hz` in `16`; its derivations `EOG1:A1` and `EOG1:A2`, absent from `sub-25`, are `256 Hz` in `21` recordings and `128 Hz` in `16`; `EMG`, `EMG+`, `EMG-`, and `ECG 2` are `256 Hz`; and `sub-35` `Pleth` is `128 Hz`. Per-channel hardware filter cutoffs (`HP:0.2Hz LP:35.0Hz` on EEG, `HP:0.2Hz LP:10.0Hz` on EOG, `HP:10.0Hz` + `50 Hz` notch on EMG, `HP:0.2Hz LP:1000.0Hz` + `50 Hz` notch on ECG) and physical units (`uV`, or `n/a` for `Pleth`) in `*_channels.tsv` come directly from each EDF+ channel header; the notch filters are stated only in the EDF+ headers, not in `*_channels.tsv`. Sample arrays are unchanged from the upstream EDF+ files; EDF header patient/recording fields were anonymized, the header start date was set to `01.01.85` and the start time to `00.00.00`.
+`SamplingFrequency: 256.0` in `*_eeg.json` reflects the highest channel sampling rate in each EDF+ data record, while exact per-channel rates are recorded in `*_channels.tsv`: scalp `EEG` channels are `128 Hz` across recordings except `sub-07` where `A2` and `O1` are `64 Hz`; `EOG2` derivations are `128 Hz`; `EOG1` is `256 Hz` in `22` recordings and `128 Hz` in `16`; its derivations `EOG1:A1` and `EOG1:A2`, absent from `sub-25`, are `256 Hz` in `21` recordings and `128 Hz` in `16`; `EMG`, `EMG+`, `EMG-`, and `ECG 2` are `256 Hz`; and `sub-35` `Pleth` is `128 Hz`. Per-channel filter settings (`HP:0.2Hz LP:35.0Hz` on EEG, `HP:0.2Hz LP:10.0Hz` on EOG, `HP:10.0Hz` + `50 Hz` notch on EMG, `HP:0.2Hz LP:1000.0Hz` + `50 Hz` notch on ECG) come from the EDF+ channel headers. The channel tables give the high-pass and low-pass settings and units (`uV`, or `n/a` for `Pleth`). Only the EDF+ headers give the notch settings. EDF header patient/recording fields were anonymized, the header start date was set to `01.01.85` and the start time to `00.00.00`. The original time of day cannot be recovered from these headers.
 
 ## Events and quality-control derivatives
 
@@ -107,5 +55,3 @@ Recordings were collected overnight (afternoon/evening to the following morning)
 
 - Licence: `CC-BY-4.0` (matching both upstream Mendeley Data v2 records).
 - Ethics approval (from Nekrasova et al., 2020, https://doi.org/10.1016/j.sleepx.2020.100024, recorded verbatim in `dataset_description.json` `EthicsApprovals`): "This study was carried out in compliance with the Declaration of Helsinki and was approved by the Ethical Committee of Federal Research and Clinical Center of Intensive Care Medicine and Rehabilitology. Patients’ relatives provided written informed consent for the participation in the study."
-
-Note on overnight timing: True clock time of day is lost after date and time anonymization of the overnight EDF+ recordings.

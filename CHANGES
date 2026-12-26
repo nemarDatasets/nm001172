@@ -1,3 +1,7 @@
+1.0.19	2026-12-26
+	- Adopted the exact title of the first Mendeley record (10.17632/7byy6n8fwr.2). The README and citation identify both parts, including 10.17632/cz4mp794z7.2.
+	- Corrected the earlier statement about clinical information. Part 1 provides supplementary documents that this BIDS copy omits. Clarified the scope of the 38 recordings and the gap at 36.edf.
+
 1.0.18	2026-12-25
 	- Added a sentence in README noting that true clock time of day is lost after date and time anonymization of the overnight EDF+ recordings.
 

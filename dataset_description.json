@@ -1,5 +1,5 @@
 {
-  "Name": "Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Parts 1 and 2",
+  "Name": "Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Part 1",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -25,8 +25,8 @@
     "https://data.mendeley.com/datasets/7byy6n8fwr/2",
     "https://data.mendeley.com/datasets/cz4mp794z7/2"
   ],
-  "Version": "1.0.18",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "Version": "1.0.19",
+  "HowToAcknowledge": "Please cite both Mendeley Data records (10.17632/7byy6n8fwr.2 and 10.17632/cz4mp794z7.2) and the accompanying study (10.1016/j.sleepx.2020.100024).",
   "EthicsApprovals": [
     "This study was carried out in compliance with the Declaration of Helsinki and was approved by the Ethical Committee of Federal Research and Clinical Center of Intensive Care Medicine and Rehabilitology. Patients\u2019 relatives provided written informed consent for the participation in the study."
   ]
