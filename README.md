@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001172-blue)](https://doi.org/10.82901/nemar.nm001172)
+
 # Overnight Polysomnographic Records of Patients with Chronic Disorders of Consciousness, Part 1
 
 **Combined BIDS release of Parts 1 and 2.** This copy contains 38 raw overnight polysomnography recordings from patients with chronic disorders of consciousness. It includes all 23 available EDFs from Part 1 and 15 of the 16 from Part 2. The dataset title follows the first Mendeley record.
